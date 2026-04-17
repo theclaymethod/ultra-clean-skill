@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ultra Clean"
+  short_description: "Eight-lane repo cleanup"
+  default_prompt: "Use $ultra-clean to audit this repo, report the highest-confidence cleanup work, and implement the safe changes."
